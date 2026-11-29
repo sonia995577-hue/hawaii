@@ -1,13 +1,13 @@
-/* Hawaii Trip Companion — iOS Safari & Chrome Full-Offline Service Worker (v47) */
-const CACHE_NAME = "hawaii-trip-pwa-v47";
+/* Hawaii Trip Companion — iOS Safari & Chrome Full-Offline Service Worker (v48) */
+const CACHE_NAME = "hawaii-trip-pwa-v48";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./proto.html",
-  "./manifest.webmanifest?v=r47",
-  "./lib/three.min.js?v=r47",
-  "./lib/island3d.js?v=r47",
+  "./manifest.webmanifest?v=r48",
+  "./lib/three.min.js?v=r48",
+  "./lib/island3d.js?v=r48",
   "./data/terrain/bi_dem.png",
   "./data/terrain/oahu_dem.png",
   "./art/pwa/apple-touch-icon.png",
